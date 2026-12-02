@@ -155,9 +155,8 @@ section{padding-block:112px}
 
 .era{display:flex;flex-direction:column;gap:8px;padding-top:40px;border-top:1px solid var(--line)}
 .era p{color:var(--muted)}
-.era a,.chip.pub{color:var(--green);text-decoration:none}
-.chip.pub{border-color:color-mix(in srgb,var(--green) 45%,var(--line))}
-.chip.pub:hover,.era a:hover{text-decoration:underline}
+.era a{color:var(--green);text-decoration:none}
+.era a:hover{text-decoration:underline}
 .ai-note.pt{background:var(--surface);border-color:var(--line)}
 .ai-note.pt b{color:var(--blue)}
 .feat.case{grid-template-columns:minmax(0,1fr)}
@@ -258,10 +257,7 @@ section{padding-block:112px}
 .card:hover::before{opacity:1}
 .card .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .card .stack{font-family:var(--f-mono);font-size:12px;color:var(--muted)}
-.card .vis{font-family:var(--f-pixel);font-size:10px;letter-spacing:.08em;padding:2px 8px;border-radius:4px;background:var(--surface2);color:var(--muted);text-decoration:none;white-space:nowrap}
-.card a.vis{background:color-mix(in srgb,var(--green) 18%,var(--surface2));color:var(--green)}
-.card a.vis:hover{background:var(--green);color:#062114}
-.card h3{font-size:20px;font-weight:700}
+.card h4{font-size:20px;font-weight:700}
 .card p{font-size:15px}
 .card p.d{color:var(--muted);font-size:14px}
 
@@ -710,36 +706,42 @@ section{padding-block:112px}
     <div class="sec-head rv">
       <span class="eyebrow">More Work</span>
       <h2>그 밖의 작업</h2>
-      <p>회사의 작은 프로젝트, 팀 프로젝트, 개인 프로젝트, 그리고 작업 중 필요해서 직접 만든 툴입니다.</p>
     </div>
-    <div class="grid">
-      <article class="card rv"><div class="top"><span class="stack">Unity · C#</span><span class="vis">사일로</span></div><h3>3매치 레벨툴</h3><p class="meta"><span><b>기간</b>2025.12 (7일)</span><span><b>역할</b>레벨툴 제작</span></p><p>3매치 게임의 레벨 제작 생산성을 높이는 툴.</p><p class="d">Unity GUIEditor로 제작</p></article>
-      <article class="card rv"><div class="top"><span class="stack">Unity · C#</span><span class="vis">사일로</span></div><h3>스도쿠 (프로토타입)</h3><p class="meta"><span><b>기간</b>2024.02 – 2025.12</span><span><b>역할</b>게임 클라이언트</span></p><p>대용량 문제 데이터를 위한 데이터 시스템 재설계.</p><p class="d">JSON으로 관리하던 문제를 1만 문제도 문제없는 바이너리 파일로 변경</p></article>
-      <article class="card rv"><div class="top"><span class="stack">Unity · C#</span><a class="vis" href="https://github.com/LeeMyeungJun/Portfolio/tree/master/TheMonster_TeamProject" target="_blank" rel="noopener">PUBLIC ↗</a></div><h3>TheMonster</h3><p class="meta"><span><b>팀</b>프로그래머 3인</span><span><b>역할</b>몬스터, 최적화, 일정·프로젝트 관리</span></p><p>3인칭 TPS 팀 프로젝트.</p><p class="d">직접 만든 비헤이비어 트리와 EQS(NavMesh 경로 가능 여부·거리로 지점 점수화), 시네머신 카메라 연출</p></article>
-      <article class="card rv"><div class="top"><span class="stack">Unity · XR</span><a class="vis" href="https://github.com/LeeMyeungJun/Portfolio/tree/master/TheFuture_VRPorejct" target="_blank" rel="noopener">PUBLIC ↗</a></div><h3>TheFuture</h3><p class="meta"><span><b>팀</b>3인 (프로그래머 2 · 기획 1)</span><span><b>역할</b>몬스터 외 콘텐츠, 최적화, 일정 관리</span></p><p>색을 바꿔 쓰는 페인트 건의 VR FPS 퍼즐.</p><p class="d">템플릿 메서드 패턴으로 색별 능력 분리, 베지어 가이드 라인, LOD·오클루전 컬링·라이트맵 최적화</p></article>
-      <article class="card rv"><div class="top"><span class="stack">Unreal · C++</span><a class="vis" href="https://github.com/LeeMyeungJun/Portfolio/tree/master/Unreal_Project" target="_blank" rel="noopener">PUBLIC ↗</a></div><h3>UC02 Action</h3><p class="meta"><span><b>소속</b>개인 프로젝트</span></p><p>근접·마법 액션과 적 AI를 갖춘 Unreal C++ 액션.</p><p class="d">무기별 장착·공격 클래스와 데이터 에셋, 애님 노티파이로 콤보·충돌 타이밍, 비헤이비어 트리 서비스·태스크</p></article>
-      <article class="card rv"><div class="top"><span class="stack">.NET 9 WPF · C++20</span><span class="vis">PRIVATE</span></div><h3>AnimTool25D</h3><p class="meta"><span><b>소속</b>개인 프로젝트</span><span><b>역할</b>설계·검증, 구현은 AI 에이전트</span></p><p>2D 리깅·애니메이션 저작 툴과 Godot GDExtension 런타임.</p><p class="d">물리 제약 시뮬레이터, 아틀라스 패커, 결정론적 export, Spine 4.1 가져오기·내보내기</p></article>
-      <article class="card rv"><div class="top"><span class="stack">Godot 4.7 · 3D</span><span class="vis">PRIVATE</span></div><h3>Snack Please</h3><p class="meta"><span><b>소속</b>개인 프로젝트</span><span><b>역할</b>설계·검증, 구현은 AI 에이전트</span></p><p>손님을 받고 음식을 파는 3D 레스토랑 운영 게임 (가제).</p><p class="d">메뉴 카탈로그 기반 주문, 드라이브스루, 직원 고용. 볼트 기반 작업 계약을 처음 실전 적용</p></article>
-      <article class="card rv"><div class="top"><span class="stack">Godot 4.7 · C#</span><span class="vis">PRIVATE</span></div><h3>Match3 Runtime</h3><p class="meta"><span><b>소속</b>개인 프로젝트</span><span><b>역할</b>설계·검증, 구현은 AI 에이전트</span></p><p>C# 베이스 템플릿 위의 매치3 퍼즐 런타임.</p><p class="d">특수 블록 5종과 최대 256회 연쇄, 매치가 생기지 않는 셔플, JSON 규칙 데이터</p></article>
-      <article class="card rv"><div class="top"><span class="stack">Unity 2022.3 · C#</span><a class="vis" href="https://github.com/LeeMyeungJun/CodeStyle" target="_blank" rel="noopener">PUBLIC ↗</a></div><h3>CodeStyle</h3><p class="meta"><span><b>소속</b>개인 프로젝트</span></p><p>코드 구조를 보여 주기 위한 탄막 피하기 게임.</p><p class="d">Simulator partial 분리, 탄 종류별 오브젝트 풀, GC 할당 없는 순회, ms 단위 고정 업데이트</p></article>
-      <article class="card rv"><div class="top"><span class="stack">Unity · C#</span><span class="vis">PRIVATE</span></div><h3>Sathla</h3><p class="meta"><span><b>소속</b>개인 프로젝트</span></p><p>플레이어, NPC, 폭탄이 등장하는 2D 액션.</p><p class="d">UnityHFSM 기반 NPC 추적·공격 AI, Ready·Playing·HitPause·Result 상태 관리</p></article>
+    <h3 id="more-company" class="rv" style="margin-bottom:16px">회사 작업</h3>
+    <div class="grid" role="group" aria-labelledby="more-company">
+      <article class="card rv"><div class="top"><span class="stack">Unity · C#</span></div><h4>3매치 레벨툴</h4><p class="meta"><span><b>기간</b>2025.12 (7일)</span><span><b>역할</b>레벨툴 제작</span></p><p>3매치 게임의 레벨 제작 생산성을 높이는 툴.</p><p class="d">Unity GUIEditor로 제작</p></article>
+      <article class="card rv"><div class="top"><span class="stack">Unity · C#</span></div><h4>스도쿠 (프로토타입)</h4><p class="meta"><span><b>기간</b>2024.02 – 2025.12</span><span><b>역할</b>게임 클라이언트</span></p><p>대용량 문제 데이터를 위한 데이터 시스템 재설계.</p><p class="d">JSON으로 관리하던 문제를 1만 문제도 문제없는 바이너리 파일로 변경</p></article>
     </div>
 
-    <div class="sec-head rv" style="margin-top:72px;margin-bottom:24px">
-      <span class="eyebrow">Tools · Experiments</span>
-      <h2 style="font-size:clamp(22px,3vw,30px)">툴과 실험작</h2>
+    <h3 id="more-outside" class="rv" style="margin:40px 0 16px">회사 외 작업</h3>
+    <div role="group" aria-labelledby="more-outside">
+      <div class="grid">
+        <article class="card rv"><div class="top"><span class="stack">Unity · C#</span></div><h4>TheMonster</h4><p class="meta"><span><b>팀</b>프로그래머 3인</span><span><b>역할</b>몬스터, 최적화, 일정·프로젝트 관리</span></p><p>3인칭 TPS 팀 프로젝트.</p><p class="d">직접 만든 비헤이비어 트리와 EQS(NavMesh 경로 가능 여부·거리로 지점 점수화), 시네머신 카메라 연출</p></article>
+        <article class="card rv"><div class="top"><span class="stack">Unity · XR</span></div><h4>TheFuture</h4><p class="meta"><span><b>팀</b>3인 (프로그래머 2 · 기획 1)</span><span><b>역할</b>몬스터 외 콘텐츠, 최적화, 일정 관리</span></p><p>색을 바꿔 쓰는 페인트 건의 VR FPS 퍼즐.</p><p class="d">템플릿 메서드 패턴으로 색별 능력 분리, 베지어 가이드 라인, LOD·오클루전 컬링·라이트맵 최적화</p></article>
+        <article class="card rv"><div class="top"><span class="stack">Unreal · C++</span></div><h4>UC02 Action</h4><p>근접·마법 액션과 적 AI를 갖춘 Unreal C++ 액션.</p><p class="d">무기별 장착·공격 클래스와 데이터 에셋, 애님 노티파이로 콤보·충돌 타이밍, 비헤이비어 트리 서비스·태스크</p></article>
+        <article class="card rv"><div class="top"><span class="stack">.NET 9 WPF · C++20</span></div><h4>AnimTool25D</h4><p class="meta"><span><b>역할</b>설계·검증, 구현은 AI 에이전트</span></p><p>2D 리깅·애니메이션 저작 툴과 Godot GDExtension 런타임.</p><p class="d">물리 제약 시뮬레이터, 아틀라스 패커, 결정론적 export, Spine 4.1 가져오기·내보내기</p></article>
+        <article class="card rv"><div class="top"><span class="stack">Godot 4.7 · 3D</span></div><h4>Snack Please</h4><p class="meta"><span><b>역할</b>설계·검증, 구현은 AI 에이전트</span></p><p>손님을 받고 음식을 파는 3D 레스토랑 운영 게임 (가제).</p><p class="d">메뉴 카탈로그 기반 주문, 드라이브스루, 직원 고용. 볼트 기반 작업 계약을 처음 실전 적용</p></article>
+        <article class="card rv"><div class="top"><span class="stack">Godot 4.7 · C#</span></div><h4>Match3 Runtime</h4><p class="meta"><span><b>역할</b>설계·검증, 구현은 AI 에이전트</span></p><p>C# 베이스 템플릿 위의 매치3 퍼즐 런타임.</p><p class="d">특수 블록 5종과 최대 256회 연쇄, 매치가 생기지 않는 셔플, JSON 규칙 데이터</p></article>
+        <article class="card rv"><div class="top"><span class="stack">Unity 2022.3 · C#</span></div><h4>CodeStyle</h4><p>코드 구조를 보여 주기 위한 탄막 피하기 게임.</p><p class="d">Simulator partial 분리, 탄 종류별 오브젝트 풀, GC 할당 없는 순회, ms 단위 고정 업데이트</p></article>
+        <article class="card rv"><div class="top"><span class="stack">Unity · C#</span></div><h4>Sathla</h4><p>플레이어, NPC, 폭탄이 등장하는 2D 액션.</p><p class="d">UnityHFSM 기반 NPC 추적·공격 AI, Ready·Playing·HitPause·Result 상태 관리</p></article>
+      </div>
+
+      <div class="sec-head rv" style="margin-top:72px;margin-bottom:24px">
+        <span class="eyebrow">Tools · Experiments</span>
+        <h4 style="font-size:clamp(22px,3vw,30px)">툴과 실험작</h4>
+      </div>
+      <ul class="oneline rv">
+        <li><b>AtlasUIEditor</b>아틀라스로 게임 UI를 배치하고 JSON으로 저장하는 편집기<code>C# · WinForms</code></li>
+        <li><b>TextureAtlasExporter</b>이진 트리 bin packing으로 이미지를 아틀라스 PNG·JSON으로 묶는 툴<code>C# · WinForms</code></li>
+        <li><b>CLI-Translator</b>콘솔 버퍼를 읽어 번역하고 키 입력을 주입하는 툴<code>C# · Win32</code></li>
+        <li><b>Universal Audio Converter</b>게임용 오디오를 폴더 단위로 일괄 변환<code>C# · FFmpeg</code></li>
+        <li><b>Maple Rhythm</b>메이플스토리 월드 4키 리듬게임, 차트 JSON → 곡 데이터 변환기<code>mLua · Node.js</code></li>
+        <li><b>Run Idle · Little Puppy</b>베이스 템플릿에서 파생한 방치형 러너와 강아지 육성 게임<code>Godot · C#</code></li>
+        <li><b>Figma Name Agent</b>Figma 리소스 이름을 규칙대로 정리하는 AI 에이전트용 MCP 도구, 승인 후에만 적용<code>Go · JS · MCP</code></li>
+        <li><b>Game Project AI Vault</b>세션 게이트·Task 계약·구조 검증을 갖춘 AI 작업 볼트 템플릿<code>Python · Obsidian</code></li>
+        <li><b>DesktopPet</b>Live2D 데스크톱 펫에 로컬 LLM과 감정 분석 연결<code>Python · PowerShell</code></li>
+      </ul>
     </div>
-    <ul class="oneline rv">
-      <li><b>AtlasUIEditor</b>아틀라스로 게임 UI를 배치하고 JSON으로 저장하는 편집기<code>C# · WinForms</code> <a class="chip pub" href="https://github.com/LeeMyeungJun/AtlasUIEditor" target="_blank" rel="noopener">PUBLIC ↗</a></li>
-      <li><b>TextureAtlasExporter</b>이진 트리 bin packing으로 이미지를 아틀라스 PNG·JSON으로 묶는 툴<code>C# · WinForms</code> <a class="chip pub" href="https://github.com/LeeMyeungJun/TextureAtlasExporter" target="_blank" rel="noopener">PUBLIC ↗</a></li>
-      <li><b>CLI-Translator</b>콘솔 버퍼를 읽어 번역하고 키 입력을 주입하는 툴<code>C# · Win32</code> <a class="chip pub" href="https://github.com/LeeMyeungJun/CLI-Translator" target="_blank" rel="noopener">PUBLIC ↗</a></li>
-      <li><b>Universal Audio Converter</b>게임용 오디오를 폴더 단위로 일괄 변환<code>C# · FFmpeg</code> <a class="chip pub" href="https://github.com/LeeMyeungJun/Universal-Audio-Converter" target="_blank" rel="noopener">PUBLIC ↗</a></li>
-      <li><b>Maple Rhythm</b>메이플스토리 월드 4키 리듬게임, 차트 JSON → 곡 데이터 변환기<code>mLua · Node.js</code></li>
-      <li><b>Run Idle · Little Puppy</b>베이스 템플릿에서 파생한 방치형 러너와 강아지 육성 게임<code>Godot · C#</code></li>
-      <li><b>Figma Name Agent</b>Figma 리소스 이름을 규칙대로 정리하는 AI 에이전트용 MCP 도구, 승인 후에만 적용<code>Go · JS · MCP</code></li>
-      <li><b>Game Project AI Vault</b>세션 게이트·Task 계약·구조 검증을 갖춘 AI 작업 볼트 템플릿<code>Python · Obsidian</code></li>
-      <li><b>DesktopPet</b>Live2D 데스크톱 펫에 로컬 LLM과 감정 분석 연결<code>Python · PowerShell</code></li>
-    </ul>
   </div>
 </section>
 
